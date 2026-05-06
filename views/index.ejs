@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create User</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            padding: 40px;
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            width: 300px;
+            border-radius: 5px;
+        }
+
+        input, button {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Register</h2>
+
+<form action="/create" method="POST">
+
+    <!-- Username -->
+    <input 
+        type="text" 
+        name="username" 
+        placeholder="Enter username" 
+        required
+    >
+
+    <!-- Email -->
+    <input 
+        type="email" 
+        name="email" 
+        placeholder="Enter email" 
+        required
+    >
+
+    <!-- Password -->
+    <input 
+        type="password" 
+        name="password" 
+        placeholder="Enter password" 
+        required
+    >
+
+    <!-- Age -->
+    <input 
+        type="number" 
+        name="age" 
+        placeholder="Enter age" 
+        required
+    >
+
+    <!-- Submit Button -->
+    <button type="submit">
+        Submit
+    </button>
+
+</form>
+
+<a href="/login">Already have account? Login</a>
+
+</body>
+</html>
